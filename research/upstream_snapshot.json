@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Google's differential privacy libraries.",
+    "nameWithOwner": "google/differential-privacy",
+    "stargazerCount": 3308,
+    "updatedAt": "2026-04-20T07:18:09Z",
+    "url": "https://github.com/google/differential-privacy"
+  },
+  "issues": [
+    {
+      "number": 400,
+      "title": "ajmirisarkar888@gmail.com",
+      "url": "https://github.com/google/differential-privacy/issues/400"
+    },
+    {
+      "number": 397,
+      "title": "RFC: dp accounting should use rust as its backend",
+      "url": "https://github.com/google/differential-privacy/issues/397"
+    },
+    {
+      "number": 379,
+      "title": "Add support for parallel composition in dp-accounting",
+      "url": "https://github.com/google/differential-privacy/issues/379"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 408,
+      "title": "Solve the data race problem.",
+      "url": "https://github.com/google/differential-privacy/pull/408"
+    },
+    {
+      "number": 405,
+      "title": "Reject NaN in ClampFloat64 and check L1 sensitivity overflow in Laplace noise",
+      "url": "https://github.com/google/differential-privacy/pull/405"
+    },
+    {
+      "number": 404,
+      "title": "Validate decoded fields in GobDecode to prevent nil noise, invalid bounds, and division by zero",
+      "url": "https://github.com/google/differential-privacy/pull/404"
+    }
+  ]
+}
